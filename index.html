@@ -106,28 +106,15 @@
 </head>
 <body class="pb-24 md:pb-0 overflow-x-hidden">
 
-  <!-- TOP UTILITY BAR -->
-  <div class="bg-[#0B4D2C] text-white text-[11px] sm:text-xs border-b border-white/10">
-    <div class="max-w-7xl mx-auto px-3 sm:px-4 py-2 flex items-center justify-between gap-2">
-      <div class="flex flex-wrap items-center gap-x-3 sm:gap-x-4 gap-y-1">
-        <span class="inline-flex items-center gap-1.5">
-            <label>
-    <input type="radio" name="phoneNum" value="918879188777" checked> नंबर 1 (88791)
-  </label>
-  <label>
-    <input type="radio" name="phoneNum" value="919560645475"> नंबर 2 (95606)
-  </label>
-  <button onclick="openWhatsApp()">WhatsApp खोलें</button>
-</div>
+          <a href="https://wa.me/918879188777" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-[#E0A019] transition">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-[#E0A019] shrink-0"></i>
+          <span>+91 88791 88777</span>
+        </a>
+        <a href="https://wa.me/919560645475" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 hover:text-[#E0A019] transition">
+          <i data-lucide="phone" class="w-3.5 h-3.5 text-[#E0A019] shrink-0"></i>
+          <span>+91 95606 45475</span>
+        </a>
 
-<script>
-function openWhatsApp() {
-  const number = document.querySelector('input[name="phoneNum"]:checked').value;
-  window.open(`https://api.whatsapp.com/send?phone=${number}`, '_blank');
-}
-</script>
-
-        </span>
         <a href="mailto:suryadeepfoundation777@gmail.com" class="inline-flex items-center gap-1.5 hover:text-[#E0A019] transition-colors">
           <i data-lucide="mail" class="w-3.5 h-3.5 text-[#E0A019] shrink-0"></i>
           <span class="break-all">suryadeepfoundation777@gmail.com</span>
